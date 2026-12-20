@@ -2,3 +2,5 @@ node_modules/
 dist/
 thuyet-trinh-de12/
 *.log
+test-results/
+playwright-report/

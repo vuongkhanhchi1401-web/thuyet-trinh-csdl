@@ -1835,3 +1835,34 @@ kbd {
   .grid-sql-studio,
   .grid-3-outro { grid-template-columns: 1fr; overflow-y: auto; }
 }
+
+/* Keep slide navigation available on touch screens and without a keyboard. */
+.bottom-dock .nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  min-height: 34px;
+  padding: 5px 12px;
+  border: 1px solid var(--border-gold);
+  border-radius: 999px;
+  background: var(--pill-bg);
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+.bottom-dock .nav-btn:disabled { opacity: 0.45; cursor: default; }
+.dock-inner, .dock-right { gap: 8px; }
+
+@media (max-width: 700px) {
+  .top-hud { height: 54px; padding: 0 8px; gap: 8px; }
+  .hud-left { display: none; }
+  .hud-right { width: 100%; overflow-x: auto; gap: 6px; }
+  .speaker-pill { display: none; }
+  .hud-icon-btn { white-space: nowrap; flex-shrink: 0; }
+  .slide-stage { top: 54px; bottom: 50px; padding: 4px 8px; }
+  .slide-inner { overflow-y: auto; overscroll-behavior: contain; }
+  .bottom-dock { right: 8px; bottom: 6px; }
+  .kpi-strip-8, .rules-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
