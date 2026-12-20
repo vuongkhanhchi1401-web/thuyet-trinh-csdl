@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <title>Đề 12 · CSDL Quản Lý Quán Cà Phê — Nhóm 4 (TA3801)</title>
+    <script type="module" crossorigin src="./assets/index-C50C0z63.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-W1GXdoxJ.css">
+  </head>
+  <body>
+    <!-- Full-bleed Three.js 3D WebGL Stage -->
+    <canvas id="webgl-canvas" aria-label="3D Coffee & SQL Architecture Scene"></canvas>
+
+    <!-- Warm Sunlit Atmospheric Glow -->
+    <div class="ambient-vignette"></div>
+
+    <!-- Top Presentation Header Bar -->
+    <header class="top-hud" id="top-hud">
+      <div class="hud-left">
+        <span class="brand-dot"></span>
+        <span class="brand-title">Đề 12 · Quản Lý Quán Cà Phê</span>
+        <span class="hud-divider">/</span>
+        <span class="hud-chapter" id="hud-chapter">Giới thiệu</span>
+      </div>
+
+      <div class="hud-right">
+        <div class="speaker-pill" id="speaker-pill">
+          <span class="speaker-dot" id="speaker-dot"></span>
+          <span id="speaker-name">Cả nhóm (Nhóm 4)</span>
+        </div>
+
+        <button class="hud-icon-btn" id="btn-theme" title="Đổi giao diện Sáng / Tối (Phím T)">
+          <span id="theme-label">Nền sáng</span>
+        </button>
+        <button class="hud-icon-btn" id="btn-3d-mode" title="Chế độ xoay 3D tự do (Phím 3)">
+          <span>Mô hình 3D</span>
+        </button>
+        <button class="hud-icon-btn" id="btn-notes" title="Ghi chú thuyết trình (Phím N)">
+          <span>Ghi chú</span>
+        </button>
+        <button class="hud-icon-btn" id="btn-grid" title="Mục lục 14 slide (Phím G)">
+          <span>Mục lục</span>
+        </button>
+        <button class="hud-icon-btn" id="btn-fullscreen" title="Toàn màn hình (Phím F)">
+          <span>Toàn màn hình</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Slide Stage -->
+    <main class="slide-stage" id="slide-stage"></main>
+
+    <!-- Floating Exit Banner when in 3D Free-Orbit Spotlight Mode -->
+    <div class="orbit-banner" id="orbit-banner" hidden>
+      <span>Kéo chuột để xoay mô hình · Cuộn để thu phóng · Nhấn vào khối bảng 3D để xem cột</span>
+      <button class="btn btn-primary btn-sm" id="btn-exit-3d">Thoát chế độ 3D (Esc)</button>
+    </div>
+
+    <!-- Bottom Navigation Dock -->
+    <footer class="bottom-dock" id="bottom-dock">
+      <div class="progress-rail">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div class="dock-inner">
+        <button class="nav-btn" id="btn-prev" title="Slide trước (←)">
+          ← Trước
+        </button>
+
+        <div class="slide-dots" id="slide-dots"></div>
+
+        <div class="dock-right">
+          <span class="slide-counter mono" id="slide-counter">01 / 14</span>
+          <button class="nav-btn nav-next" id="btn-next" title="Slide tiếp (→ / Space)">
+            Tiếp →
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Presenter Speaker Notes Drawer -->
+    <aside class="notes-drawer" id="notes-drawer" hidden>
+      <div class="notes-head">
+        <div>
+          <span class="section-tag">Gợi ý lời thuyết trình</span>
+          <strong id="notes-speaker-label">Cả nhóm</strong>
+        </div>
+        <button class="close-btn" id="btn-close-notes" aria-label="Đóng ghi chú">×</button>
+      </div>
+      <p class="notes-body" id="notes-body"></p>
+    </aside>
+
+    <!-- Slide Overview Grid Modal -->
+    <div class="modal-backdrop" id="grid-modal" hidden>
+      <div class="modal-sheet grid-sheet">
+        <div class="modal-head">
+          <div>
+            <span class="section-tag">Điều hướng nhanh &amp; Hỏi đáp Q&amp;A</span>
+            <h3>Mục Lục 14 Slide Thuyết Trình — Nhóm 4</h3>
+          </div>
+          <button class="close-btn" id="btn-close-grid" aria-label="Đóng mục lục">×</button>
+        </div>
+        <div class="overview-grid" id="overview-grid"></div>
+      </div>
+    </div>
+
+    <!-- SSMS / Diagram Image Lightbox -->
+    <div class="modal-backdrop" id="lightbox-modal" hidden>
+      <div class="lightbox-sheet">
+        <div class="lightbox-head">
+          <span id="lightbox-caption">Hình minh họa</span>
+          <button class="close-btn" id="btn-close-lightbox" aria-label="Đóng ảnh">×</button>
+        </div>
+        <div class="lightbox-img-wrap">
+          <img id="lightbox-img" src="" alt="Minh họa báo cáo" />
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
